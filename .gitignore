@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtualenvs
+venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Notebook outputs and model artifacts
+maskrcnn_output/
+outputs/
+*.log
+
+# Model weights
+*.pth
+*.ckpt
+weights/
+
+# Windows
+Thumbs.db
